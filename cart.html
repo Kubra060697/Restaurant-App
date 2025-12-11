@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="styles3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page-background">
+        <div class="app-container">
+            
+            <header class="header">
+                <button class="icon-btn back-btn"><a href="index.html">←</a></button>
+                <h1 class="page-title">Your Cart</h1>
+                <div class="empty-space"></div> 
+            </header>
+
+            <main class="cart-items-list">
+                
+                <div class="cart-item">
+                    <div class="item-image-wrapper">
+                        <img src="burger.jpg" alt="Cheese Bomb Burger" class="item-image">
+                    </div>
+                    <div class="item-details">
+                        <p class="item-name">Cheese Bomb Burger</p>
+                        <div class="rating-info">
+                            <span class="stars">★★★★★</span>
+                            <span class="option-size">Large</span>
+                        </div>
+                    </div>
+                    <div class="item-price-and-qty">
+                        <p class="item-price">€ 10.00</p>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus-btn">—</button>
+                            <span class="qty-count">1</span>
+                            <button class="qty-btn plus-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="item-image-wrapper">
+                        <img src="Kacchi.png" alt="Kacchi Biriyani" class="item-image">
+                    </div>
+                    <div class="item-details">
+                        <p class="item-name">Kacchi Biriyani</p>
+                        <div class="rating-info">
+                            <span class="stars gray">★★★★☆</span>
+                            <span class="option-size">Medium</span>
+                        </div>
+                    </div>
+                    <div class="item-price-and-qty">
+                        <p class="item-price">€ 18.00</p>
+                        <div class="quantity-control">
+                            <button class="qty-btn minus-btn">—</button>
+                            <span class="qty-count">2</span>
+                            <button class="qty-btn plus-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spacer"></div>
+                
+                <div class="totals-section">
+                    <div class="total-row">
+                        <span>Subtotal</span>
+                        <span>€ 46.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Tax</span>
+                        <span>€ 1.98</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Delivery fee</span>
+                        <span>€ 4.70</span>
+                    </div>
+                    <div class="total-row total-amount">
+                        <span>Total</span>
+                        <span>€ 52.68</span>
+                    </div>
+                </div>
+            </main>
+            
+            <div class="checkout-bar">
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+          
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-primary: #FFC107; 
+    --color-background-app: #fff; 
+    --color-background-page: #a0a0a0; 
+    --color-text-dark: #333;
+    --color-text-light: #555;
+    --max-width-mobile: 450px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background-page);
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center;
+    padding: 20px 0; 
+}
+
+
+.app-container {
+    width: 90%;
+    max-width: var(--max-width-mobile); 
+    background-color: var(--color-background-app);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    padding-bottom: 80px; 
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #000; 
+    cursor: pointer;
+    font-weight: 800;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+
+.content-scroll {
+   
+    padding: 0 20px; 
+}
+
+
+.food-image-wrapper {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.food-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 18px; 
+    margin-top: 100px;
+    margin-left: 50px;
+}
+
+
+.food-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.rating-section {
+    text-align: center;
+    margin-bottom: 30px;
+    
+}
+
+.stars {
+    color: var(--color-primary); 
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-right: 70px;
+}
+
+.reviews {
+    font-size: 14px;
+    color: var(--color-text-light);
+    margin-left: 10px;
+    margin-right: 100px;
+   
+    
+}
+
+.food-description {
+    font-size: 15px;
+    color: var(--color-text-dark);
+    line-height: 1.5;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.delivery-time {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-text-light);
+    margin-bottom: 30px;
+}
+
+
+.customization-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+.options-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.option {
+    flex-grow: 1;
+    text-align: center;
+    padding: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-light);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.option.active {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-text-dark);
+}
+
+
+.add-to-cart-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: var(--max-width-mobile); 
+    background-color: var(--color-background-app);
+    padding: 15px 20px;
+    border-radius: 0 0 18px 18px; 
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    background-color: var(--color-primary);
+    border: none;
+    padding: 15px 0;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+   
+}
+.add-to-cart-btn a{
+    text-decoration: none;
+    color: var(--color-text-dark);
+}
+
+.add-to-cart-btn span {
+    padding: 0 20px;
+}
+
+
+}
